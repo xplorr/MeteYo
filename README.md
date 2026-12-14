@@ -12,7 +12,9 @@ Instead of reading long lists of numbers, you see the whole forecast at a glance
 
 MeteYo uses the free Open-Meteo weather API (https://open-meteo.com). It retrieves the daily and hourly forecast for your device location, or for any place you search by name, and draws everything locally on your Android device. No account or API key is required.
 
-![Application screenshot](images/screenshot-s.jpg)
+![Application screenshot](images/screenshot1-s.jpg)
+![Application screenshot](images/screenshot2-s.jpg)
+![Application screenshot](images/screenshot3-s.jpg)
 
 Features
 --------
